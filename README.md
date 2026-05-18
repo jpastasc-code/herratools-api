@@ -1,4 +1,4 @@
-# 🔧 HerraTools API
+#  HerraTools API
 
 > Mini proyecto de aprendizaje — Marketplace de alquiler de herramientas y equipos
 > Desarrollado como proyecto formativo previo a **RentaMaq** (plataforma de maquinaria pesada)
