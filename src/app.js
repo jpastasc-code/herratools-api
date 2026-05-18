@@ -12,7 +12,7 @@ app.use(express.json());
 app.use('/api/auth', authRoutes);
 
 app.get('/', (req, res) => {
-  res.json({ message: 'HerraTools API funcionando ✅' });
+  res.json({ message: 'HerraTools API funcionando bien' });
 });
 
 const PORT = process.env.PORT || 3000;
